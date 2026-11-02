@@ -2,20 +2,19 @@
 
 # Hi, I'm Indra Mahkota
 
-I build Android and Kotlin Multiplatform applications alongside full-stack web systems, with professional experience in telecommunications, investment, and mobile application security. My focus is application architecture, API integration, and making systems easier to maintain.
+I build mobile applications and backend services with Kotlin, alongside web systems with Next.js.
 
 ## Tech stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=kotlin,java,ts,js,spring,postgres,react,nextjs,docker,githubactions&perline=10" width="360" alt="Kotlin, Java, TypeScript, JavaScript, Spring, PostgreSQL, React, Next.js, Docker, GitHub Actions">
+  <img src="https://skillicons.dev/icons?i=kotlin,java,ts,js,spring,postgres,react,nextjs&perline=8" width="300" alt="Kotlin, Java, TypeScript, JavaScript, Spring, PostgreSQL, React, Next.js">
 </p>
 
 | Area | Tools |
 | --- | --- |
-| **Mobile** | Kotlin, Java, Jetpack Compose, Kotlin Multiplatform, Coroutines, Ktor, Koin, BLE, Health Connect |
-| **Backend & AI** | Spring Boot, PostgreSQL/pgvector, MCP, OpenAPI, hybrid document retrieval, workflow automation |
+| **Mobile** | Kotlin, Java, Jetpack Compose, Kotlin Multiplatform, Coroutines |
+| **Backend & AI** | Spring Boot, Ktor, OpenAPI, PostgreSQL with pgvector, MCP servers |
 | **Web** | TypeScript, JavaScript, React, Next.js |
-| **Architecture & delivery** | MVVM, dependency injection, API integration, unit testing, Git, GitHub Actions, Docker |
 
 ## Selected work
 
