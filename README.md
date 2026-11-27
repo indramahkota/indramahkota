@@ -34,7 +34,7 @@ I build mobile applications and backend services with Kotlin, alongside web syst
     </td>
     <td width="50%" valign="top">
       <h3>QRMomen</h3>
-      <p>An event photo-sharing app. Guests join by QR and share over Bluetooth and Wi-Fi.</p>
+      <p>An app for sharing event photos in one album. Join by QR code and share over Bluetooth and local Wi-Fi.</p>
       <p>
         <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin">
         <img src="https://img.shields.io/badge/Multiplatform-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin Multiplatform">
