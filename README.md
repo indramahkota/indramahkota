@@ -12,7 +12,7 @@ I build mobile applications and backend services with Kotlin, alongside web syst
 
 | Area | Tools |
 | --- | --- |
-| **Mobile** | Kotlin, Java, Jetpack Compose, Kotlin Multiplatform, Coroutines |
+| **Mobile & Multiplatform** | Kotlin, Java, Jetpack Compose, Kotlin Multiplatform, Coroutines |
 | **Backend & AI** | Spring Boot, Ktor, OpenAPI, PostgreSQL with pgvector, MCP servers |
 | **Web** | TypeScript, JavaScript, React, Next.js |
 
@@ -22,8 +22,7 @@ I build mobile applications and backend services with Kotlin, alongside web syst
   <tr>
     <td width="50%" valign="top">
       <h3>Averra AI</h3>
-      <p>An agentic AI platform in active development for document retrieval, workflow automation, task planning, file generation, and user-controlled memory.</p>
-      <p>Built an MCP server, hybrid retrieval, Kotlin/Spring Boot services, a Next.js web client, and a Kotlin Multiplatform client for Android, iOS, and desktop.</p>
+      <p>An AI workspace for answering questions from connected sources, creating files, and organising work.</p>
       <p>
         <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin">
         <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot">
@@ -35,11 +34,10 @@ I build mobile applications and backend services with Kotlin, alongside web syst
     </td>
     <td width="50%" valign="top">
       <h3>QRMomen</h3>
-      <p>An Android event photo-sharing app that brings guests into a shared album through QR codes and event links.</p>
-      <p>Developed the Android application and its product landing page.</p>
+      <p>An event photo-sharing app. Guests join by QR and share over Bluetooth and Wi-Fi.</p>
       <p>
         <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin">
-        <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android">
+        <img src="https://img.shields.io/badge/Multiplatform-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin Multiplatform">
       </p>
       <a href="https://www.indramahkota.info/projects/qrmomen"><b>Case study →</b></a> ·
       <a href="https://qrmomen.indramahkota.info"><b>Website →</b></a> ·
